@@ -38,6 +38,7 @@
 
 ## Insights articles
 
+- [Cybersecurity after the AI boom](https://klemsr.com/insights/cybersecurity-after-ai-boom.html): How AI changed social engineering, data leakage, and generated code, and the controls delivery teams still need.
 - [Graph engineering for enterprise AI](https://klemsr.com/insights/graph-engineering-enterprise-ai-2026.html): How knowledge graphs, GraphRAG, and context graphs give production AI reliable relationships, provenance, and memory.
 - [Context engineering beyond prompts](https://klemsr.com/insights/context-engineering-enterprise-ai-architecture-2026.html): A practical architecture for governed retrieval, memory, permissions, provenance, and evaluation around enterprise AI.
 - [AI agent observability in 2026](https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html): Traces, offline and online evaluations, production guardrails, and the scorecard teams need to operate agents safely.

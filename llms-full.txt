@@ -76,23 +76,24 @@ A: Send your resume and a short introduction to career@klemsr.com. Use contactus
 
 ## Insights / articles (canonical URLs)
 
-1. https://klemsr.com/insights/graph-engineering-enterprise-ai-2026.html — Graph engineering, knowledge graphs, GraphRAG, and context graphs
-2. https://klemsr.com/insights/context-engineering-enterprise-ai-architecture-2026.html — Context engineering for production enterprise AI
-3. https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html — AI agent traces, evaluations, and production guardrails
-4. https://klemsr.com/insights/mcp-model-context-protocol-enterprise-ai.html — MCP and enterprise AI
-5. https://klemsr.com/insights/construction-digital-transformation-india.html — Construction digital transformation India
-6. https://klemsr.com/insights/business-locked-ai-website-assistants.html — Business-locked AI assistants
-7. https://klemsr.com/insights/measuring-agentic-ai-roi.html — Measuring agentic AI ROI
-8. https://klemsr.com/insights/ai-assisted-software-development-2026.html — AI-assisted software development 2026
-9. https://klemsr.com/insights/why-open-source-first.html — Why open-source first
-10. https://klemsr.com/insights/from-idea-to-production.html — From idea to production
-11. https://klemsr.com/insights/cloud-native-devops.html — Cloud-native and DevOps
-12. https://klemsr.com/insights/ai-in-enterprise-software.html — AI in enterprise software
-13. https://klemsr.com/insights/ml-and-your-data.html — Machine learning and your data
-14. https://klemsr.com/insights/responsible-ai-trust-and-transparency.html — Responsible AI
-15. https://klemsr.com/insights/enterprise-ai-agents-workflows.html — Enterprise AI agents
-16. https://klemsr.com/insights/rag-llms-private-enterprise-data.html — RAG and LLMs on private data
-17. https://klemsr.com/insights/finops-cloud-cost-optimization.html — FinOps and cloud cost optimization
+1. https://klemsr.com/insights/cybersecurity-after-ai-boom.html — Cybersecurity after the AI boom
+2. https://klemsr.com/insights/graph-engineering-enterprise-ai-2026.html — Graph engineering, knowledge graphs, GraphRAG, and context graphs
+3. https://klemsr.com/insights/context-engineering-enterprise-ai-architecture-2026.html — Context engineering for production enterprise AI
+4. https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html — AI agent traces, evaluations, and production guardrails
+5. https://klemsr.com/insights/mcp-model-context-protocol-enterprise-ai.html — MCP and enterprise AI
+6. https://klemsr.com/insights/construction-digital-transformation-india.html — Construction digital transformation India
+7. https://klemsr.com/insights/business-locked-ai-website-assistants.html — Business-locked AI assistants
+8. https://klemsr.com/insights/measuring-agentic-ai-roi.html — Measuring agentic AI ROI
+9. https://klemsr.com/insights/ai-assisted-software-development-2026.html — AI-assisted software development 2026
+10. https://klemsr.com/insights/why-open-source-first.html — Why open-source first
+11. https://klemsr.com/insights/from-idea-to-production.html — From idea to production
+12. https://klemsr.com/insights/cloud-native-devops.html — Cloud-native and DevOps
+13. https://klemsr.com/insights/ai-in-enterprise-software.html — AI in enterprise software
+14. https://klemsr.com/insights/ml-and-your-data.html — Machine learning and your data
+15. https://klemsr.com/insights/responsible-ai-trust-and-transparency.html — Responsible AI
+16. https://klemsr.com/insights/enterprise-ai-agents-workflows.html — Enterprise AI agents
+17. https://klemsr.com/insights/rag-llms-private-enterprise-data.html — RAG and LLMs on private data
+18. https://klemsr.com/insights/finops-cloud-cost-optimization.html — FinOps and cloud cost optimization
 
 ## Site structure
 
