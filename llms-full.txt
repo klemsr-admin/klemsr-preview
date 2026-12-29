@@ -101,7 +101,6 @@ A: Send your resume and a short introduction to career@klemsr.com. Use contactus
 - Services: https://klemsr.com/services/index.html
 - Products: https://klemsr.com/products/index.html
 - Technology: https://klemsr.com/technology/index.html
-- Founders: https://klemsr.com/founders/index.html
 - Konstrukteur: https://klemsr.com/products/konstrukteur.html
 - Klemsr Neura: https://klemsr.com/products/neura.html
 - Insights index: https://klemsr.com/insights/index.html

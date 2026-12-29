@@ -4,7 +4,7 @@
   if (window.location.hash === "#team") {
     var mainScript = document.querySelector('script[src$="assets/js/main.js"]');
     if (mainScript) {
-      window.location.replace(mainScript.getAttribute("src").replace(/assets\/js\/main\.js$/, "founders/index.html"));
+      window.location.replace(mainScript.getAttribute("src").replace(/assets\/js\/main\.js$/, "#about"));
     }
   }
 

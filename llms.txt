@@ -8,7 +8,6 @@
 - [Services](https://klemsr.com/services/index.html): Enterprise software, mobile apps, cloud and DevOps, legacy modernization, web applications, and QA
 - [Products](https://klemsr.com/products/index.html): Konstrukteur and Klemsr Neura
 - [Technology](https://klemsr.com/technology/index.html): Architecture canvas and AI delivery circuit with engineer accountability and source handover
-- [Founders](https://klemsr.com/founders/index.html): Six founders and their titles
 - [Konstrukteur](https://klemsr.com/products/konstrukteur.html): Construction ERP for India
 - [Klemsr Neura](https://klemsr.com/products/neura.html): Business-locked AI assistant
 - [Insights](https://klemsr.com/insights/index.html): Tech and AI articles
