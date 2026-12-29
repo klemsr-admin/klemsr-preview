@@ -305,6 +305,7 @@
       ai: "AI drafts a structured brief from the conversation and existing notes.",
       engineer: "Engineers confirm users, constraints, integrations, and risks.",
       benefit: "A reviewed brief before architecture and build begin.",
+      security: "We record who uses the system, what data is sensitive, and which access or compliance constraints the business already has.",
       points: ["Stakeholder and system inventory", "Non-functional needs: security, scale, compliance", "Risks that will shape architecture"],
     },
     {
@@ -314,7 +315,8 @@
       ai: "AI proposes interface options, edge cases, and missing decisions.",
       engineer: "Engineers choose the architecture, stack, and handover path.",
       benefit: "A clear technical plan with reasons for each choice.",
-      points: ["Domain model and integration boundaries", "Open-source stack choices with a reason for each", "Handover path defined before build starts"],
+      security: "The plan names roles, data boundaries, and where secrets and credentials will live before build starts.",
+      points: ["Domain model and integration boundaries", "Access roles, data boundaries, and secret handling", "Handover path defined before build starts"],
     },
     {
       kicker: "Implementation",
@@ -323,7 +325,8 @@
       ai: "AI drafts code, tests, and documentation for engineer review.",
       engineer: "Engineers edit, review, and remain accountable for what ships.",
       benefit: "Working software with review notes, not unsupervised output.",
-      points: ["Application, API, and data layers", "Code review and documentation as the system grows", "Engineers remain accountable for what ships"],
+      security: "Secrets stay out of source code. Access follows the agreed roles. AI-drafted code is reviewed before it ships.",
+      points: ["Application, API, and data layers", "Secrets kept out of the repository", "Engineers remain accountable for what ships"],
     },
     {
       kicker: "Quality",
@@ -332,7 +335,8 @@
       ai: "AI helps prepare test cases and summarise what the checks found.",
       engineer: "Engineers judge failures, coverage, and release readiness.",
       benefit: "Evidence of what passed before the business depends on it.",
-      points: ["Unit, API, and end-to-end coverage", "Load and failure cases where the business depends on them", "Release evidence, not a hidden demo"],
+      security: "Release checks include access rules and the cases that would expose data or break a permission.",
+      points: ["Unit, API, and end-to-end coverage", "Access and permission checks before release", "Release evidence, not a hidden demo"],
     },
     {
       kicker: "Operations",
@@ -341,7 +345,8 @@
       ai: "AI helps draft runbooks and highlight release or health signals.",
       engineer: "Engineers own environments, pipelines, and production decisions.",
       benefit: "A system that can be released, watched, and improved.",
-      points: ["Cloud environments chosen for the business", "Repeatable pipelines and infrastructure-as-code", "Signals for release health and production issues"],
+      security: "Environments, pipelines, and production access stay controlled. Health signals and backups are part of keeping the system safe to operate.",
+      points: ["Cloud environments chosen for the business", "Controlled production access and backups", "Signals for release health and production issues"],
     },
     {
       kicker: "Ownership",
@@ -350,7 +355,8 @@
       ai: "AI helps assemble handover notes from the repository and runbooks.",
       engineer: "Engineers confirm the source, access, and operating instructions.",
       benefit: "You keep the repository, documentation, and credentials.",
-      points: ["Repository and build instructions", "Runbooks and architecture notes", "Credentials and open standards so the client can continue"],
+      security: "Credentials, access, and security notes move with the repository and runbooks, so the business can operate what it owns.",
+      points: ["Repository and build instructions", "Runbooks and architecture notes", "Credentials, access, and security notes transferred with the system"],
     },
   ];
 
@@ -460,6 +466,7 @@
     var ai = document.getElementById("techStageAi");
     var engineer = document.getElementById("techStageEngineer");
     var benefit = document.getElementById("techStageBenefit");
+    var security = document.getElementById("techStageSecurity");
     var points = [
       document.getElementById("techStagePoint1"),
       document.getElementById("techStagePoint2"),
@@ -488,6 +495,7 @@
       if (ai) ai.textContent = stage.ai;
       if (engineer) engineer.textContent = stage.engineer;
       if (benefit) benefit.textContent = stage.benefit;
+      if (security) security.textContent = stage.security;
       points.forEach(function (node, pointIndex) {
         if (node) node.textContent = stage.points[pointIndex];
       });

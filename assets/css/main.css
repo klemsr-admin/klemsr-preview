@@ -2857,6 +2857,7 @@ body {
 .tech-arch-layer span,
 .tech-arch-rails span,
 .tech-stage-lanes span,
+.tech-stage-security span,
 .tech-circuit-legend span {
   display: block;
   color: var(--color-accent);
@@ -2868,7 +2869,8 @@ body {
 
 .tech-arch-layer strong,
 .tech-arch-rails strong,
-.tech-stage-lanes strong {
+.tech-stage-lanes strong,
+.tech-stage-security strong {
   display: block;
   margin-top: 0.12rem;
   font-size: var(--text-sm);
@@ -3015,11 +3017,16 @@ body {
   margin-top: 0.7rem;
 }
 
-.tech-stage-lanes article {
+.tech-stage-lanes article,
+.tech-stage-security {
   padding: 0.6rem 0.7rem;
   background: #fff;
   border: 1px solid var(--color-hairline);
   border-radius: 0.65rem;
+}
+
+.tech-stage-security {
+  margin-top: 0.5rem;
 }
 
 .tech-stage-points {
@@ -3074,6 +3081,7 @@ body {
 .tech-circuit-legend .is-ai { background: var(--color-accent); }
 .tech-circuit-legend .is-eng { background: #1f6feb; }
 .tech-circuit-legend .is-own { background: #12141a; }
+.tech-circuit-legend .is-sec { background: #8a5a12; }
 
 .tech-strength-section .tech-strength-grid {
   gap: 0.65rem;
