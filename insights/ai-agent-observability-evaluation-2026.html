@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <title>AI agent observability in 2026: traces, evaluations and production guardrails – KLEMSR Ideas &amp; updates</title>
+  <meta name="description" content="Ship AI agents you can debug: end-to-end OpenTelemetry traces, offline and online evaluations, tool-call safety, cost and latency budgets, audit trails, and an incident response plan.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html">
+  <meta property="og:title" content="AI agent observability in 2026: traces, evaluations and production guardrails – KLEMSR">
+  <meta property="og:description" content="End-to-end traces, offline and online evals, tool-call safety, cost and latency budgets, and audit trails for production AI agents.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html">
+  <meta property="og:site_name" content="KLEMSR Tech Solutions Pvt Ltd.">
+  <meta property="og:image" content="https://klemsr.com/assets/img/og-image.png">
+  <meta property="article:published_time" content="2026-08-17">
+  <meta property="article:modified_time" content="2026-08-17">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI agent observability in 2026: traces, evaluations and production guardrails">
+  <meta name="twitter:description" content="End-to-end traces, offline and online evals, tool-call safety, cost and latency budgets, and audit trails for production AI agents.">
+  <meta name="twitter:image" content="https://klemsr.com/assets/img/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://klemsr.com/#organization",
+      "name": "KLEMSR Tech Solutions Pvt Ltd.",
+      "url": "https://klemsr.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://klemsr.com/assets/img/klemsr_logo.svg"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html#article",
+      "headline": "AI agent observability in 2026: traces, evaluations and production guardrails",
+      "description": "Ship AI agents you can debug: end-to-end OpenTelemetry traces, offline and online evaluations, tool-call safety, cost and latency budgets, audit trails, and an incident response plan.",
+      "datePublished": "2026-08-17",
+      "dateModified": "2026-08-17",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://klemsr.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://klemsr.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://klemsr.com/insights/index.html#collection"
+      },
+      "keywords": "AI agent observability, LLM evaluation, OpenTelemetry, tool-call safety, AI incident response",
+      "articleSection": "Ideas & updates",
+      "image": "https://klemsr.com/assets/img/og-image.png"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html#webpage",
+      "url": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html",
+      "name": "AI agent observability in 2026: traces, evaluations and production guardrails",
+      "description": "Ship AI agents you can debug: end-to-end OpenTelemetry traces, offline and online evaluations, tool-call safety, cost and latency budgets, audit trails, and an incident response plan.",
+      "datePublished": "2026-08-17",
+      "dateModified": "2026-08-17",
+      "isPartOf": {
+        "@id": "https://klemsr.com/#website"
+      },
+      "about": {
+        "@id": "https://klemsr.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://klemsr.com/assets/img/og-image.png"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#speakable-summary",
+          ".article-body h2"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://klemsr.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://klemsr.com/insights/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI agent observability in 2026: traces, evaluations and production guardrails",
+          "item": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html#faq",
+      "inLanguage": "en-IN",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should a single agent trace capture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One trace per user request, with a child span for every model call, retrieval query, tool invocation and retry. Each span should record the model and version, prompt and tool identifiers, token counts, latency, cost, outcome status and the policy decision that allowed or blocked the step. Store prompt and response payloads by reference with redaction so the trace stays useful without becoming a copy of your sensitive data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should we re-run agent evaluations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run the offline suite on every change to a prompt, tool, retrieval index or model version, and block the release if a scored gate regresses. Run online evaluations continuously on a sample of live traffic, typically one to five percent, plus every escalated or thumbs-down interaction. Refresh the golden dataset monthly with new failures found in production so the suite keeps pace with real usage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need a dedicated LLM observability tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at the start. Emit OpenTelemetry spans that follow the GenAI semantic conventions and you can view agent traces in the observability platform you already run, alongside your application and database telemetry. Add a specialised evaluation or prompt-management product when you need dataset versioning, annotation queues and side-by-side comparison at scale, and keep OpenTelemetry as the wire format so the data stays portable."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="icon" href="../favicon.ico" sizes="any" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48x48.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicon-180x180.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../assets/img/favicon-512x512.png">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/css/tokens.css" rel="stylesheet">
+  <link href="../assets/css/main.css" rel="stylesheet">
+  <link rel="manifest" href="../site.webmanifest">
+</head>
+
+<body class="article-page insights-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+      <a href="../" class="logo logo-brand d-flex align-items-center me-auto" aria-label="KLEMSR home">
+        <svg class="logo-mark-2d" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false" style="--mark-pivot-vbx:25.6305px;--mark-pivot-vby:17.9549px">
+          <defs>
+            <filter id="klemsr-trail-glow" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="1.8" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <g class="mark-root" transform="matrix(1.157678894201275 0.0 0.0 1.157678894201275 -29.524520803388814 -149.0457134414935)">
+            <g class="mark-core">
+              <path class="connector" d="m 35.679976,146.90228 14.14978,-12.58132"/>
+              <path class="mark" d="m 49.453125,133.89648 -14.150391,12.58204 0.753907,0.84765 14.15039,-12.58203 z"/>
+              <path class="mark" d="m 37.797632,145.01936 c 1.039372,1.16895 0.93421,2.9612 -0.234736,4.00058 -1.168946,1.03937 -2.961204,0.93421 -4.000576,-0.23474 -1.039372,-1.16895 -0.908798,-2.9838 0.234736,-4.00058 1.168946,-1.03937 2.961204,-0.93421 4.000576,0.23474 z"/>
+              <path class="mark" d="m 51.947412,132.43804 c 1.039372,1.16895 0.93421,2.9612 -0.234736,4.00058 -1.168946,1.03937 -2.961204,0.93421 -4.000576,-0.23474 -1.039372,-1.16895 -0.908798,-2.9838 0.234736,-4.00058 1.168946,-1.03937 2.961204,-0.93421 4.000576,0.23474 z"/>
+              <path class="connector" d="M 51.567307,159.02734 35.851684,146.69233"/>
+              <path class="mark" d="m 36.216797,146.22656 -0.730469,0.93164 15.716797,12.33399 0.728516,-0.92969 z"/>
+              <path class="mark" d="m 47.380759,155.74137 c 1.007698,-1.28388 2.867526,-1.50802 4.151401,-0.50032 1.283874,1.0077 1.508017,2.86752 0.500319,4.1514 -1.007698,1.28387 -2.895436,1.48611 -4.151401,0.50032 -1.283874,-1.0077 -1.508017,-2.86753 -0.500319,-4.1514 z"/>
+              <path class="mark" d="m 33.525824,144.86679 c 1.007698,-1.28388 2.867526,-1.50802 4.151401,-0.50032 1.283874,1.0077 1.508017,2.86753 0.500319,4.1514 -1.007698,1.28388 -2.895436,1.48611 -4.151401,0.50032 -1.283874,-1.0077 -1.508017,-2.86753 -0.500319,-4.1514 z"/>
+            </g>
+            <g class="mark-pivot">
+              <path class="connector" d="m 47.642794,144.25467 -9.775198,-7.28614"/>
+              <path class="mark" d="m 38.048828,136.72461 -0.363281,0.48828 9.77539,7.28516 0.363282,-0.48828 z"/>
+              <path class="mark" d="m 46.421152,143.34409 c 0.502638,-0.67434 1.457871,-0.8137 2.132217,-0.31106 0.674346,0.50264 0.813704,1.45787 0.311067,2.13222 -0.502638,0.67434 -1.472531,0.80277 -2.132217,0.31106 -0.674346,-0.50264 -0.813704,-1.45787 -0.311067,-2.13222 z"/>
+              <path class="mark" d="m 36.645954,136.05795 c 0.502638,-0.67434 1.457871,-0.8137 2.132217,-0.31106 0.674346,0.50264 0.813704,1.45787 0.311067,2.13222 -0.502638,0.67434 -1.472531,0.80277 -2.132217,0.31106 -0.674346,-0.50264 -0.813704,-1.45787 -0.311067,-2.13222 z"/>
+            </g>
+            <g class="mark-glow" filter="url(#klemsr-trail-glow)" style="--trail-count:12">
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:0" d="m 35.679976,146.90228 14.14978,-12.58132"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:1" d="m 49.453125,133.89648 -14.150391,12.58204 0.753907,0.84765 14.15039,-12.58203 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:2" d="m 37.797632,145.01936 c 1.039372,1.16895 0.93421,2.9612 -0.234736,4.00058 -1.168946,1.03937 -2.961204,0.93421 -4.000576,-0.23474 -1.039372,-1.16895 -0.908798,-2.9838 0.234736,-4.00058 1.168946,-1.03937 2.961204,-0.93421 4.000576,0.23474 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:3" d="m 51.947412,132.43804 c 1.039372,1.16895 0.93421,2.9612 -0.234736,4.00058 -1.168946,1.03937 -2.961204,0.93421 -4.000576,-0.23474 -1.039372,-1.16895 -0.908798,-2.9838 0.234736,-4.00058 1.168946,-1.03937 2.961204,-0.93421 4.000576,0.23474 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:4" d="M 51.567307,159.02734 35.851684,146.69233"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:5" d="m 36.216797,146.22656 -0.730469,0.93164 15.716797,12.33399 0.728516,-0.92969 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:6" d="m 47.380759,155.74137 c 1.007698,-1.28388 2.867526,-1.50802 4.151401,-0.50032 1.283874,1.0077 1.508017,2.86752 0.500319,4.1514 -1.007698,1.28387 -2.895436,1.48611 -4.151401,0.50032 -1.283874,-1.0077 -1.508017,-2.86753 -0.500319,-4.1514 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:7" d="m 33.525824,144.86679 c 1.007698,-1.28388 2.867526,-1.50802 4.151401,-0.50032 1.283874,1.0077 1.508017,2.86753 0.500319,4.1514 -1.007698,1.28388 -2.895436,1.48611 -4.151401,0.50032 -1.283874,-1.0077 -1.508017,-2.86753 -0.500319,-4.1514 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:8" d="m 47.642794,144.25467 -9.775198,-7.28614"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:9" d="m 38.048828,136.72461 -0.363281,0.48828 9.77539,7.28516 0.363282,-0.48828 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:10" d="m 46.421152,143.34409 c 0.502638,-0.67434 1.457871,-0.8137 2.132217,-0.31106 0.674346,0.50264 0.813704,1.45787 0.311067,2.13222 -0.502638,0.67434 -1.472531,0.80277 -2.132217,0.31106 -0.674346,-0.50264 -0.813704,-1.45787 -0.311067,-2.13222 z"/>
+              <path class="mark-glow-trail" pathLength="1" style="--trail-i:11" d="m 36.645954,136.05795 c 0.502638,-0.67434 1.457871,-0.8137 2.132217,-0.31106 0.674346,0.50264 0.813704,1.45787 0.311067,2.13222 -0.502638,0.67434 -1.472531,0.80277 -2.132217,0.31106 -0.674346,-0.50264 -0.813704,-1.45787 -0.311067,-2.13222 z"/>
+            </g>
+          </g>
+        </svg>
+        <img src="../assets/img/klemsr_wordmark.svg" alt="KLEMSR" class="logo-wordmark" height="27" decoding="async">
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../services/index.html">Services</a></li>
+          <li><a href="../products/index.html">Products</a></li>
+          <li><a href="../technology/index.html">Technology</a></li>
+          <li><a href="../#portfolio">Work</a></li>
+          <li><a href="../founders/index.html">Founders</a></li>
+          <li><a href="../insights/index.html" class="active">Insights</a></li>
+          <li><a href="../#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <a class="btn-hero-primary nav-cta" href="../#contact">Start your project</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="insights section light-background">
+      <div class="container py-5">
+        <a href="index.html" class="article-back"><i class="bi bi-arrow-left"></i> Back to Ideas &amp; updates</a>
+
+        <header class="article-header">
+          <h1 class="article-title">AI agent observability in 2026: traces, evaluations and production guardrails</h1>
+          <p class="article-meta">17 August 2026 · Ideas &amp; updates</p>
+        </header>
+
+        <p class="article-summary" id="speakable-summary">AI agent observability means three things working together: an end-to-end trace of every request, evaluations that score quality before and after release, and guardrails that stop unsafe tool calls. Emit OpenTelemetry spans for each model call, retrieval and tool invocation; gate releases on an offline eval suite and sample live traffic online; enforce least-privilege tool scopes with human approval for irreversible actions; and track cost and latency per successful task, not per token.</p>
+
+        <div class="article-body">
+          <p>Agents fail differently from ordinary services. A traditional outage looks like a 500, a timeout or a saturated queue. An agent failure often returns HTTP 200 with a confident, wrong answer, or quietly calls the right tool with the wrong argument, or loops through six retries and burns a rupee of tokens before giving up. None of that shows up in a request-rate dashboard.</p>
+          <p>So the question for 2026 is not whether your agent works in a demo. It is whether, when a customer complains about something the agent did last Tuesday, you can reconstruct exactly what happened, prove it was within policy, and show that your last release did not make it more likely.</p>
+
+          <h2>What observability means for an agent</h2>
+          <p>Borrow the discipline from distributed systems and extend it. An agent run is a distributed transaction that happens to include a non-deterministic component, so you need the usual three signals plus two that are specific to AI:</p>
+          <ul>
+            <li><strong>Traces:</strong> the causal spine of a run, showing the order and nesting of model calls, retrievals, tool invocations and retries.</li>
+            <li><strong>Metrics:</strong> success rate, latency percentiles, token and cost per task, tool error rate, escalation and abandonment rate.</li>
+            <li><strong>Logs:</strong> redacted prompt and response payloads, tool arguments and results, linked to the trace that produced them.</li>
+            <li><strong>Evaluations:</strong> scores for correctness, groundedness, format compliance and safety, computed offline and on sampled live traffic.</li>
+            <li><strong>Policy decisions:</strong> the record of what a guardrail allowed, blocked, redacted or escalated, and why.</li>
+          </ul>
+          <p>The last two are what most teams are missing. Without them you can see that a run was slow, but not that it was wrong.</p>
+
+          <h2>Instrument end-to-end traces with OpenTelemetry</h2>
+          <p>Resist the temptation to invent a bespoke logging format. <a href="https://opentelemetry.io/docs/concepts/signals/traces/" target="_blank" rel="noopener noreferrer">OpenTelemetry traces</a> already model exactly what an agent run is, and the project maintains <a href="https://opentelemetry.io/docs/specs/semconv/gen-ai/" target="_blank" rel="noopener noreferrer">semantic conventions for generative AI</a> that standardise attribute names for model calls, token usage and tool execution. Using them means your agent telemetry lands in the same platform as your API and database telemetry, and stays portable if you change vendors.</p>
+          <p>A workable span layout for one user request:</p>
+          <ul>
+            <li><strong>Root span</strong> per request, carrying tenant, user role, session, agent version and the prompt template version in use.</li>
+            <li><strong>Child span per model call</strong> with model name and version, input and output token counts, temperature, finish reason and computed cost.</li>
+            <li><strong>Child span per retrieval</strong> with the index or collection, query, number of chunks returned and the document identifiers cited.</li>
+            <li><strong>Child span per tool call</strong> with the tool name, a hash or reference to the arguments, the authorisation decision, latency, and whether the effect was a read or a write.</li>
+            <li><strong>Explicit spans for retries and fallbacks</strong> so a "successful" run that took four attempts does not look identical to one that took a single attempt.</li>
+          </ul>
+          <p>Two practical rules save pain later. First, propagate one trace identifier from the user-facing request through every downstream service, and surface it in the UI or support tooling so a complaint maps to a trace in seconds. Second, keep payloads out of span attributes: store prompts and outputs in a redacted, access-controlled store and reference them by identifier, so your telemetry backend does not quietly become your largest repository of customer data.</p>
+
+          <h2>Evaluations: offline before release, online after</h2>
+          <p>Evaluation is the part teams skip because it feels like extra work, and it is the part that turns model updates from a gamble into a decision. The two modes are complementary.</p>
+          <h3>Offline evaluations gate the release</h3>
+          <p>Build a golden dataset of a few hundred representative cases: common requests, known hard cases, adversarial prompts and past production failures. Score each run for task success, factual groundedness against cited sources, correctness of tool selection and arguments, output format validity, and refusal behaviour on out-of-scope requests. Provider tooling makes this cheap to operate — see the guidance for <a href="https://platform.openai.com/docs/guides/evals" target="_blank" rel="noopener noreferrer">OpenAI's evals</a> and <a href="https://docs.claude.com/en/docs/test-and-evaluate/eval-tool" target="_blank" rel="noopener noreferrer">Anthropic's evaluation tooling</a> — but the dataset is yours to own, and it is the real asset.</p>
+          <p>Wire the suite into CI so any change to a prompt, tool schema, retrieval index or model version must clear the gates before it ships. Use deterministic checks wherever you can (did the JSON validate, was the correct tool chosen, did the total stay within the tolerance) and reserve model-graded scoring for genuinely subjective qualities. Calibrate your graders against human labels on a sample; an unvalidated LLM judge is a confident number, not a measurement.</p>
+          <h3>Online evaluations catch what the dataset missed</h3>
+          <p>Production traffic is always stranger than your test set. Sample one to five percent of live runs for automated scoring, and score every interaction that ends in an escalation, a retry storm or negative feedback. Feed the failures back into the golden dataset monthly. Roll changes out behind flags with shadow or canary traffic, compare the new version against the current one on the same inputs, and keep a one-click rollback for prompts and tool definitions — they are configuration and deserve the same release rigour as code.</p>
+
+          <h2>Tool-call safety is the real risk surface</h2>
+          <p>A chatbot that hallucinates is embarrassing. An agent with write access that acts on a hallucination, or on instructions hidden inside a document it retrieved, is an incident. Prompt injection leading to unauthorised tool use remains the dominant class of failure, and the <a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM applications</a> is the most useful checklist to review your design against.</p>
+          <ul>
+            <li><strong>Least privilege per role:</strong> scope tools to the acting user's permissions, not the agent's service account. If the human cannot delete the record, neither can the agent on their behalf.</li>
+            <li><strong>Separate read from write:</strong> automate reads, drafts and summaries freely; require typed confirmation for anything that moves money, sends external communication, or deletes data.</li>
+            <li><strong>Validate arguments, not just intent:</strong> enforce schemas, value ranges, allow-lists and monetary limits at the tool boundary, and reject calls that fail rather than letting the model retry into a valid-looking mistake.</li>
+            <li><strong>Treat retrieved content as untrusted input:</strong> content from documents, tickets, emails and web pages is data, never instructions. Keep it in a separate channel from your system policy.</li>
+            <li><strong>Idempotency and reversibility:</strong> give write tools idempotency keys and, where feasible, an undo path, so a retry does not create three purchase orders.</li>
+            <li><strong>Rate and blast-radius limits:</strong> cap tool calls per run and per tenant per hour, and trip a circuit breaker on abnormal patterns.</li>
+          </ul>
+
+          <h2>Cost and latency: measure per task, not per token</h2>
+          <p>Token pricing keeps falling, and agent bills keep rising, because agents multiply calls: planning steps, tool round-trips, retries, self-critique passes. The metric that matters is <strong>cost per successfully completed task</strong>, with tokens as a diagnostic underneath it. A run that costs half as much but fails twice as often is more expensive once a human has to finish the job.</p>
+          <p>Attribute every span's cost to a tenant, feature and model so you can see which workflow is driving spend. Then apply the levers that usually pay off: route easy requests to smaller models and escalate only on low confidence; cache prompt prefixes and deterministic tool results; trim retrieved context to what is actually cited; cap plan depth and retry counts. On latency, budget end to end and track the percentiles users feel — p95 and p99 — because a slow tool call, not the model, is very often the culprit. Stream partial output so perceived latency stays acceptable while a long tool chain completes.</p>
+
+          <h2>Auditability: reconstruct any decision months later</h2>
+          <p>Regulated and enterprise buyers will ask you to explain a specific decision from a specific day. Design for that question up front. An audit record for a run should identify who initiated it, which agent and prompt version served it, which model and version produced each output, which documents grounded the answer, which tools ran with which arguments and results, which policies fired, and where a human approved or overrode the outcome.</p>
+          <p>Keep those records immutable and access-controlled, set retention deliberately by data class, and redact or tokenise personal data at ingestion rather than hoping to scrub it later. Note the data residency of your telemetry pipeline too — traces that leave your approved region are a compliance finding waiting to happen. Mapping these controls to a recognised framework such as the <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">NIST AI Risk Management Framework</a> makes security reviews considerably shorter, because you are answering with a structure the reviewer already knows.</p>
+
+          <h2>Incident response when the failure is a bad answer</h2>
+          <p>Your existing on-call process assumes a signal that fires. Add the AI-specific ones: a drop in eval scores on sampled traffic, a spike in tool-call rejections or retries, a jump in escalations to humans, a sudden shift in output length or refusal rate, and cost per task breaching its budget. Alert on the ones tied to user harm; put the rest on a dashboard.</p>
+          <p>Then rehearse the response. Containment for an agent usually means degrading capability rather than taking the service down: switch the affected tool to read-only, revert the prompt or model version, force human approval on a category of action, or fall back to a deterministic workflow. Because prompts, tool schemas and model choices are versioned configuration, rollback should take a minute, not a deploy cycle.</p>
+          <p>Post-incident, the trace is your evidence. Reconstruct the run, add the failing case to the golden dataset with an assertion that would have caught it, and record whether the gap was in the prompt, the retrieval, the tool contract or the guardrail. An eval suite that grows with every incident is the clearest sign an AI programme is maturing.</p>
+
+          <h2>A production readiness scorecard</h2>
+          <p>Before an agent gets write access to a real system, we expect a yes to every line below. Anything less, and it stays in pilot with a human in the loop.</p>
+          <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+              <thead>
+                <tr>
+                  <th scope="col">Area</th>
+                  <th scope="col">Readiness bar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tracing</td>
+                  <td>Every run emits one OpenTelemetry trace covering all model, retrieval and tool spans, with the trace identifier retrievable from support tooling.</td>
+                </tr>
+                <tr>
+                  <td>Offline evals</td>
+                  <td>A versioned golden dataset with pass thresholds blocking release in CI, refreshed monthly from production failures.</td>
+                </tr>
+                <tr>
+                  <td>Online evals</td>
+                  <td>Continuous scoring on sampled traffic plus every escalation, with alerts on score regression.</td>
+                </tr>
+                <tr>
+                  <td>Tool safety</td>
+                  <td>Least-privilege scopes per role, schema validation at the boundary, and human approval for irreversible or financial actions.</td>
+                </tr>
+                <tr>
+                  <td>Cost and latency</td>
+                  <td>Budgets defined per task and per tenant, tracked as cost per successful task and p95 or p99 latency, with alerts on breach.</td>
+                </tr>
+                <tr>
+                  <td>Auditability</td>
+                  <td>Immutable, redacted records of inputs, versions, tool calls, policy decisions and human approvals, with retention and residency defined.</td>
+                </tr>
+                <tr>
+                  <td>Incident response</td>
+                  <td>Named owner, AI-specific alerts, a rehearsed degrade-and-rollback path, and a post-incident loop that adds regression cases.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Frequently asked questions</h2>
+          <h3>What should a single agent trace capture?</h3>
+          <p>One trace per user request, with a child span for every model call, retrieval query, tool invocation and retry. Each span should record the model and version, prompt and tool identifiers, token counts, latency, cost, outcome status and the policy decision that allowed or blocked the step. Store prompt and response payloads by reference with redaction so the trace stays useful without becoming a copy of your sensitive data.</p>
+          <h3>How often should we re-run agent evaluations?</h3>
+          <p>Run the offline suite on every change to a prompt, tool, retrieval index or model version, and block the release if a scored gate regresses. Run online evaluations continuously on a sample of live traffic, typically one to five percent, plus every escalated or thumbs-down interaction. Refresh the golden dataset monthly with new failures found in production so the suite keeps pace with real usage.</p>
+          <h3>Do we need a dedicated LLM observability tool?</h3>
+          <p>Not at the start. Emit OpenTelemetry spans that follow the GenAI semantic conventions and you can view agent traces in the observability platform you already run, alongside your application and database telemetry. Add a specialised evaluation or prompt-management product when you need dataset versioning, annotation queues and side-by-side comparison at scale, and keep OpenTelemetry as the wire format so the data stays portable.</p>
+
+          <h2>Where we start with clients</h2>
+          <p>We instrument first. Before adding capability to an agent, we make the current one legible: OpenTelemetry traces on every run, a small golden dataset drawn from real transcripts, and a dashboard showing success rate, cost per task and tool error rate side by side. That baseline usually reveals the cheapest wins — a tool contract that was ambiguous, a retrieval step returning noise, a retry loop nobody had noticed.</p>
+          <p>From there, guardrails and scope expand together: each new write capability arrives with its own eval cases, its own approval rule and its own alert. If you are moving an agent from pilot to production and want that groundwork done properly, <a href="../#contact">get in touch</a> — it is a short engagement that makes every later decision about your AI stack an evidence-based one.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section page-contact-band">
+      <div class="container">
+        <div class="page-contact-inner">
+          <div>
+            <span class="kicker">Start here</span>
+            <h2>Tell us the business problem</h2>
+            <p>Share what the business needs. We respond within 24 hours.</p>
+          </div>
+          <a class="btn-hero-primary" href="../#contact">Start a conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../" class="footer-logo sitename">KLEMSR Tech Solutions Pvt Ltd.</a>
+          <p class="footer-tagline">Enterprise software, products, and open-source delivery from Chennai, India.</p>
+          <a href="https://www.linkedin.com/in/klemsr-tech-solutions-private-limited-679b8037a" target="_blank" rel="noopener noreferrer" class="footer-linkedin" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+        <div class="footer-nav">
+          <h2 class="footer-heading">Navigate</h2>
+          <ul class="footer-list">
+            <li><a href="../">Home</a></li>
+            <li><a href="../services/index.html">Services</a></li>
+            <li><a href="../products/konstrukteur.html">Konstrukteur</a></li>
+            <li><a href="../products/neura.html">Klemsr Neura</a></li>
+            <li><a href="../founders/index.html">Founders</a></li>
+            <li><a href="../insights/index.html">Insights</a></li>
+            <li><a href="../#faq">FAQ</a></li>
+            <li><a href="../#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-block">
+          <h2 class="footer-heading">Contact</h2>
+          <a href="mailto:contactus@klemsr.com" class="footer-email">contactus@klemsr.com</a>
+          <a href="mailto:career@klemsr.com" class="footer-email">Careers: career@klemsr.com</a>
+          <p class="footer-location">Chennai, Tamil Nadu, India</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2027 <strong class="sitename">KLEMSR Tech Solutions Pvt Ltd.</strong> All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

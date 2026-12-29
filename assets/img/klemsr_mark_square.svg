@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true">
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8edf4"/>
+      <stop offset="100%" stop-color="#d8e0ea"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="42%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#0dbf5a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0dbf5a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#4d5669"/>
+      <stop offset="100%" stop-color="#5f687b"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="40" height="40" rx="9"/>
+    </clipPath>
+    <style>
+      .connector { fill: none; stroke: url(#mark); stroke-width: 0.95; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="40" height="40" rx="9" fill="url(#surface)"/>
+  <rect width="40" height="40" rx="9" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="39" height="39" rx="8.5" fill="none" stroke="url(#edge)" stroke-width="1"/>
+  <g clip-path="url(#clip)">
+    <g transform="translate(10, 6.2) scale(1.042)">
+      <g transform="translate(-33.525824,-132.43804)">
+        <path class="connector" d="m 35.679976,146.90228 14.14978,-12.58132"/>
+        <path fill="url(#mark)" d="m 49.453125,133.89648 -14.150391,12.58204 0.753907,0.84765 14.15039,-12.58203 z"/>
+        <path fill="url(#mark)" d="m 37.797632,145.01936 c 1.039372,1.16895 0.93421,2.9612 -0.234736,4.00058 -1.168946,1.03937 -2.961204,0.93421 -4.000576,-0.23474 -1.039372,-1.16895 -0.908798,-2.9838 0.234736,-4.00058 1.168946,-1.03937 2.961204,-0.93421 4.000576,0.23474 z"/>
+        <path fill="url(#mark)" d="m 51.947412,132.43804 c 1.039372,1.16895 0.93421,2.9612 -0.234736,4.00058 -1.168946,1.03937 -2.961204,0.93421 -4.000576,-0.23474 -1.039372,-1.16895 -0.908798,-2.9838 0.234736,-4.00058 1.168946,-1.03937 2.961204,-0.93421 4.000576,0.23474 z"/>
+        <path class="connector" d="M 51.567307,159.02734 35.851684,146.69233"/>
+        <path fill="url(#mark)" d="m 36.216797,146.22656 -0.730469,0.93164 15.716797,12.33399 0.728516,-0.92969 z"/>
+        <path fill="url(#mark)" d="m 47.380759,155.74137 c 1.007698,-1.28388 2.867526,-1.50802 4.151401,-0.50032 1.283874,1.0077 1.508017,2.86752 0.500319,4.1514 -1.007698,1.28387 -2.895436,1.48611 -4.151401,0.50032 -1.283874,-1.0077 -1.508017,-2.86753 -0.500319,-4.1514 z"/>
+        <path fill="url(#mark)" d="m 33.525824,144.86679 c 1.007698,-1.28388 2.867526,-1.50802 4.151401,-0.50032 1.283874,1.0077 1.508017,2.86753 0.500319,4.1514 -1.007698,1.28388 -2.895436,1.48611 -4.151401,0.50032 -1.283874,-1.0077 -1.508017,-2.86753 -0.500319,-4.1514 z"/>
+        <path class="connector" d="m 47.642794,144.25467 -9.775198,-7.28614"/>
+        <path fill="url(#mark)" d="m 38.048828,136.72461 -0.363281,0.48828 9.77539,7.28516 0.363282,-0.48828 z"/>
+        <path fill="url(#mark)" d="m 46.421152,143.34409 c 0.502638,-0.67434 1.457871,-0.8137 2.132217,-0.31106 0.674346,0.50264 0.813704,1.45787 0.311067,2.13222 -0.502638,0.67434 -1.472531,0.80277 -2.132217,0.31106 -0.674346,-0.50264 -0.813704,-1.45787 -0.311067,-2.13222 z"/>
+        <path fill="url(#mark)" d="m 36.645954,136.05795 c 0.502638,-0.67434 1.457871,-0.8137 2.132217,-0.31106 0.674346,0.50264 0.813704,1.45787 0.311067,2.13222 -0.502638,0.67434 -1.472531,0.80277 -2.132217,0.31106 -0.674346,-0.50264 -0.813704,-1.45787 -0.311067,-2.13222 z"/>
+      </g>
+    </g>
+  </g>
+</svg>

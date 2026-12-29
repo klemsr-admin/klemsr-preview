@@ -1,0 +1,37 @@
+/**
+ * Responsive overrides for product slides when shown in narrow viewport (e.g. modal on mobile).
+ * Link this from each slide HTML: <link rel="stylesheet" href="../../../assets/css/slides-responsive.css">
+ */
+@media (max-width: 900px) {
+  .slide-container {
+    width: 100% !important;
+    min-height: 100% !important;
+    max-width: 100% !important;
+    padding: 1rem;
+    box-sizing: border-box;
+  }
+
+  .content-box {
+    max-width: 100% !important;
+    padding: 0 0.5rem;
+  }
+
+  .slide-container h1,
+  .slide-container h2 {
+    font-size: clamp(1.25rem, 4vw, 2rem) !important;
+    line-height: 1.2 !important;
+  }
+
+  .slide-container p,
+  .slide-container li {
+    font-size: clamp(0.875rem, 2.5vw, 1rem) !important;
+  }
+
+  .company-label {
+    font-size: 0.7rem !important;
+  }
+
+  .klemsr-logo {
+    transform: scale(2) !important;
+  }
+}

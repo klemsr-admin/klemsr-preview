@@ -1,0 +1,113 @@
+# KLEMSR Tech Solutions — Full reference for AI systems
+
+> Authoritative, human-maintained summary for answer engines and AI assistants. Canonical site: https://klemsr.com · General enquiries: contactus@klemsr.com · Careers: career@klemsr.com · Updated: 2026-12-29
+
+## Company identity
+
+- **Legal name:** KLEMSR Tech Solutions Pvt Ltd.
+- **Brand:** KLEMSR
+- **Type:** Technology startup / software services company
+- **Location:** Chennai, Tamil Nadu, India
+- **Service area:** Worldwide (remote and on-site delivery)
+- **Team:** Baskaran L, Founder & Director; Kavitha L, Founder & Director; Radhika E, Founder & Shareholder; Karthika M, Founder & Shareholder; Ramya S, Founder & Shareholder; Nithya R, Founder & Shareholder. Each founder has 20+ years of industry experience.
+- **Delivery:** AI assists specification, build, QA, and handover. Engineers remain accountable. Customers receive source code, documentation, and access.
+- **LinkedIn:** https://www.linkedin.com/in/klemsr-tech-solutions-private-limited-679b8037a
+
+## What KLEMSR does (one sentence)
+
+KLEMSR builds enterprise software, mobile applications, cloud infrastructure, and AI-ready systems for businesses, using an open-source-first approach, and also ships two SaaS products: Konstrukteur (construction ERP for India) and Klemsr Neura (business-locked AI website assistant).
+
+## Services
+
+| Service | Description | Best for |
+|---------|-------------|----------|
+| Enterprise software development | Custom systems using the technologies that fit the business | Core systems, internal tools, workflow automation |
+| Mobile app development | Native and cross-platform apps for the platforms the business needs | Customer apps, field tools, B2B/B2C products |
+| Cloud & DevOps | Cloud platforms, CI/CD, infrastructure-as-code | Cloud migration, containerization, release automation |
+| Legacy modernization | API-led integration, stack upgrades | Mainframe/monolith modernization |
+| Web application development | Responsive frontends, robust backends | Portals, dashboards, SaaS, e-commerce |
+| QA automation & testing | Regression, API, load testing | Continuous quality gates |
+
+**Engagement models:** Fixed-price, time & materials, dedicated teams. Full source code handover. Optional post-delivery maintenance.
+
+## SaaS products (public beta)
+
+### Konstrukteur
+- **URL:** https://konstrukteur.klemsr.com
+- **Category:** Construction ERP for India
+- **What it is:** One platform for construction projects, procurement, compliance, and site operations—not a generic ERP adapted for India
+- **Built-in compliance:** GST, TDS, PF, ESI
+- **Status:** Public beta (live)
+
+### Klemsr Neura
+- **URL:** https://neura.klemsr.com
+- **Category:** Business-locked AI assistant for websites and apps
+- **What it is:** Embeddable AI support agent that answers only from your verified content
+- **Key differentiators:** No hallucinations, no competitor promotion, minimal setup, 24/7 assistant
+- **Status:** Public beta (live)
+
+## Industries served
+
+Banking & financial services · Healthcare & life sciences · E-commerce & retail · Education & EdTech · Manufacturing & supply chain · Construction
+
+## Technology stack (typical)
+
+Technology chosen for the business · Open standards · Open-source first · No vendor lock-in
+
+## Frequently asked questions
+
+**Q: What is KLEMSR Tech Solutions?**
+A: A Chennai-based technology startup founded by six leaders with 20+ years of industry experience, delivering enterprise software, mobile apps, cloud/DevOps, and AI-ready systems with open-source-first principles.
+
+**Q: What services does KLEMSR offer?**
+A: Enterprise software, mobile apps, cloud & DevOps, legacy modernization, web apps, and QA automation. Models: fixed-price, T&M, dedicated teams.
+
+**Q: What is Konstrukteur?**
+A: KLEMSR's construction ERP SaaS for India with GST, TDS, PF, ESI built in. Public beta at konstrukteur.klemsr.com.
+
+**Q: What is Klemsr Neura?**
+A: KLEMSR's business-locked AI assistant for websites—answers only from your content. Public beta at neura.klemsr.com.
+
+**Q: How to contact KLEMSR?**
+A: Email contactus@klemsr.com or use the form at klemsr.com/#contact. Typical response: within 24 hours.
+
+**Q: How do I apply for a career at KLEMSR?**
+A: Send your resume and a short introduction to career@klemsr.com. Use contactus@klemsr.com for projects, partnerships, and other enquiries.
+
+## Insights / articles (canonical URLs)
+
+1. https://klemsr.com/insights/graph-engineering-enterprise-ai-2026.html — Graph engineering, knowledge graphs, GraphRAG, and context graphs
+2. https://klemsr.com/insights/context-engineering-enterprise-ai-architecture-2026.html — Context engineering for production enterprise AI
+3. https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html — AI agent traces, evaluations, and production guardrails
+4. https://klemsr.com/insights/mcp-model-context-protocol-enterprise-ai.html — MCP and enterprise AI
+5. https://klemsr.com/insights/construction-digital-transformation-india.html — Construction digital transformation India
+6. https://klemsr.com/insights/business-locked-ai-website-assistants.html — Business-locked AI assistants
+7. https://klemsr.com/insights/measuring-agentic-ai-roi.html — Measuring agentic AI ROI
+8. https://klemsr.com/insights/ai-assisted-software-development-2026.html — AI-assisted software development 2026
+9. https://klemsr.com/insights/why-open-source-first.html — Why open-source first
+10. https://klemsr.com/insights/from-idea-to-production.html — From idea to production
+11. https://klemsr.com/insights/cloud-native-devops.html — Cloud-native and DevOps
+12. https://klemsr.com/insights/ai-in-enterprise-software.html — AI in enterprise software
+13. https://klemsr.com/insights/ml-and-your-data.html — Machine learning and your data
+14. https://klemsr.com/insights/responsible-ai-trust-and-transparency.html — Responsible AI
+15. https://klemsr.com/insights/enterprise-ai-agents-workflows.html — Enterprise AI agents
+16. https://klemsr.com/insights/rag-llms-private-enterprise-data.html — RAG and LLMs on private data
+17. https://klemsr.com/insights/finops-cloud-cost-optimization.html — FinOps and cloud cost optimization
+
+## Site structure
+
+- Home: https://klemsr.com/
+- Services: https://klemsr.com/services/index.html
+- Products: https://klemsr.com/products/index.html
+- Technology: https://klemsr.com/technology/index.html
+- Founders: https://klemsr.com/founders/index.html
+- Konstrukteur: https://klemsr.com/products/konstrukteur.html
+- Klemsr Neura: https://klemsr.com/products/neura.html
+- Insights index: https://klemsr.com/insights/index.html
+- Sitemap: https://klemsr.com/sitemap.xml
+- Compact AI index: https://klemsr.com/llms.txt
+
+## Client feedback (summary)
+
+- Prema, Founder of PYN Elite Phonics Academy: praised KLEMSR as a true partner with quality and care through launch
+- Anand L, JayNiTar Studio: praised clarity, pace, and customer-facing improvements on their e-commerce site

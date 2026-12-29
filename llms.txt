@@ -1,0 +1,62 @@
+# KLEMSR Tech Solutions
+
+> KLEMSR Tech Solutions Pvt Ltd. is a Chennai, India-based technology startup founded by six leaders with 20+ years of industry experience. We deliver enterprise software, mobile apps, cloud and DevOps, and production AI systems using an open-source-first approach. General enquiries: contactus@klemsr.com · Careers: career@klemsr.com · Updated: 2026-12-29
+
+## Core pages
+
+- [Home](https://klemsr.com/): Services, selected work, products, how KLEMSR works, FAQ, and contact
+- [Services](https://klemsr.com/services/index.html): Enterprise software, mobile apps, cloud and DevOps, legacy modernization, web applications, and QA
+- [Products](https://klemsr.com/products/index.html): Konstrukteur and Klemsr Neura
+- [Technology](https://klemsr.com/technology/index.html): Architecture canvas and AI delivery circuit with engineer accountability and source handover
+- [Founders](https://klemsr.com/founders/index.html): Founder names and titles
+- [Konstrukteur](https://klemsr.com/products/konstrukteur.html): Construction ERP for India
+- [Klemsr Neura](https://klemsr.com/products/neura.html): Business-locked AI assistant
+- [Insights](https://klemsr.com/insights/index.html): Tech and AI articles
+
+## Products (SaaS, public beta)
+
+- [Konstrukteur](https://konstrukteur.klemsr.com): Construction ERP built for India—projects, procurement, compliance, and sites with GST, TDS, PF, and ESI built in
+- [Klemsr Neura](https://neura.klemsr.com): Business-locked AI assistant for websites and apps—answers only from verified content
+
+## Services
+
+- [Enterprise software development](https://klemsr.com/services/enterprise-software.html): Custom enterprise software from KLEMSR in Chennai: core systems, internal tools, and workflow automation on open-source stacks.
+- [Mobile app development](https://klemsr.com/services/mobile-apps.html): Native and cross-platform mobile app development from KLEMSR for the platforms the business needs.
+- [Cloud and DevOps](https://klemsr.com/services/cloud-devops.html): Cloud platforms, CI/CD, and infrastructure-as-code from KLEMSR, chosen for the business.
+- [Legacy system modernization](https://klemsr.com/services/legacy-modernization.html): Legacy modernization from KLEMSR: API-led integration, stack upgrades, and open-source replacements.
+- [Web application development](https://klemsr.com/services/web-applications.html): Web application development from KLEMSR using the technologies that fit the product.
+- [QA automation and testing](https://klemsr.com/services/qa-automation.html): QA automation and testing from KLEMSR: regression, API, load testing, and continuous quality gates.
+
+## Key facts
+
+- Location: Chennai, Tamil Nadu, India (serves clients globally)
+- Founders: Baskaran L, Founder & Director; Kavitha L, Founder & Director; Radhika E, Founder & Shareholder; Karthika M, Founder & Shareholder; Ramya S, Founder & Shareholder; Nithya R, Founder & Shareholder. Six leaders with 20+ years of industry experience each.
+- Approach: Open-source first, no vendor lock-in, enterprise-grade quality with startup agility
+- Delivery: AI assists specification, build, QA, and handover. Engineers remain accountable. Customers receive source code, documentation, and access.
+- Canonical host: https://klemsr.com
+- LinkedIn: https://www.linkedin.com/in/klemsr-tech-solutions-private-limited-679b8037a
+
+## Insights articles
+
+- [Graph engineering for enterprise AI](https://klemsr.com/insights/graph-engineering-enterprise-ai-2026.html): How knowledge graphs, GraphRAG, and context graphs give production AI reliable relationships, provenance, and memory.
+- [Context engineering beyond prompts](https://klemsr.com/insights/context-engineering-enterprise-ai-architecture-2026.html): A practical architecture for governed retrieval, memory, permissions, provenance, and evaluation around enterprise AI.
+- [AI agent observability in 2026](https://klemsr.com/insights/ai-agent-observability-evaluation-2026.html): Traces, offline and online evaluations, production guardrails, and the scorecard teams need to operate agents safely.
+- [MCP and enterprise AI](https://klemsr.com/insights/mcp-model-context-protocol-enterprise-ai.html): The open standard connecting LLMs to your tools, and how to adopt MCP safely in production.
+- [Construction digital transformation in India](https://klemsr.com/insights/construction-digital-transformation-india.html): ERP, GST compliance, and site-to-HQ visibility for Indian construction firms leaving spreadsheets behind.
+- [Business-locked AI assistants](https://klemsr.com/insights/business-locked-ai-website-assistants.html): Hallucinations, competitor leakage, and stale answers: how to deploy brand-safe AI on your website.
+- [Measuring agentic AI ROI](https://klemsr.com/insights/measuring-agentic-ai-roi.html): Cycle time, override rate, and cost per task: scorecards that get agentic automation past the demo phase.
+- [AI-assisted software development in 2026](https://klemsr.com/insights/ai-assisted-software-development-2026.html): How enterprise teams balance speed with review discipline and security.
+- [Why open-source first pays off](https://klemsr.com/insights/why-open-source-first.html): Reducing vendor lock-in and total cost of ownership while keeping quality high.
+- [From idea to production](https://klemsr.com/insights/from-idea-to-production.html): A short overview of how KLEMSR runs projects and keeps stakeholders aligned.
+- [Cloud-native and DevOps](https://klemsr.com/insights/cloud-native-devops.html): Why cloud-native architecture and automated pipelines matter for a product's future.
+- [AI in enterprise software](https://klemsr.com/insights/ai-in-enterprise-software.html): Practical AI use cases for enterprise software, and where to start.
+- [Machine learning and your data](https://klemsr.com/insights/ml-and-your-data.html): Data quality, privacy, and infrastructure considerations before adopting ML.
+- [Responsible AI](https://klemsr.com/insights/responsible-ai-trust-and-transparency.html): Explainability, fairness, and governance built into the product from the start.
+- [Enterprise AI agents](https://klemsr.com/insights/enterprise-ai-agents-workflows.html): Agentic AI with guardrails for support and operations, and what to validate before production.
+- [RAG and LLMs on private data](https://klemsr.com/insights/rag-llms-private-enterprise-data.html): Retrieval-augmented generation for internal Q&A, including access control.
+- [FinOps and cloud cost optimization](https://klemsr.com/insights/finops-cloud-cost-optimization.html): Rightsizing, tagging, and operating habits that shrink cloud bills without slowing releases.
+
+## Optional
+
+- [Full reference (llms-full.txt)](https://klemsr.com/llms-full.txt)
+- [Sitemap](https://klemsr.com/sitemap.xml)
