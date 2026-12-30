@@ -21,8 +21,33 @@
     document.body.classList.toggle("scrolled", window.scrollY > 12);
   }
 
+  var mobileNavScrollY = window.scrollY || 0;
+
+  window.addEventListener("scroll", function () {
+    if (!document.body.classList.contains("mobile-nav-active")) {
+      mobileNavScrollY = window.scrollY || 0;
+    }
+  }, { passive: true });
+
   function setMobileNav(open) {
+    var root = document.documentElement;
+    if (open) {
+      mobileNavScrollY = window.scrollY || root.scrollTop || mobileNavScrollY;
+      if (header) {
+        document.body.style.setProperty("--mobile-nav-header-height", header.offsetHeight + "px");
+      }
+    }
+    root.classList.toggle("mobile-nav-active", open);
     document.body.classList.toggle("mobile-nav-active", open);
+    if (open) {
+      window.scrollTo(0, mobileNavScrollY);
+    } else {
+      document.body.style.removeProperty("--mobile-nav-header-height");
+      window.scrollTo(0, mobileNavScrollY);
+      window.requestAnimationFrame(function () {
+        window.scrollTo(0, mobileNavScrollY);
+      });
+    }
     if (!mobileNavToggleBtn) return;
     mobileNavToggleBtn.classList.toggle("bi-list", !open);
     mobileNavToggleBtn.classList.toggle("bi-x", open);

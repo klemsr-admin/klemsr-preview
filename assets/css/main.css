@@ -301,12 +301,24 @@ section,
     display: none;
   }
 
-  .mobile-nav-active {
+  html.mobile-nav-active,
+  body.mobile-nav-active {
     overflow: hidden;
   }
 
+  body.mobile-nav-active {
+    padding-top: var(--mobile-nav-header-height, var(--header-height));
+  }
+
   .mobile-nav-active .header {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
     z-index: 1200;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
   }
 
   .mobile-nav-active::before {
