@@ -1,0 +1,149 @@
+/* Companion styling for the service, product, technology, and editorial pages. */
+.content-proposal {
+  --color-canvas: #f8f9f4;
+  --color-ink: #192a24;
+  --color-muted: #59645e;
+  --color-accent: #196348;
+  --color-accent-hover: #104d37;
+  --color-focus: #196348;
+  --color-hairline: #dce2d8;
+  --page-max: 74rem;
+  --page-gutter: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 5rem;
+}
+.content-proposal .header { min-height: 5rem; background: #f8f9f4f2; border-bottom: 1px solid var(--color-hairline); }
+.content-proposal .skip-link { position: fixed; top: -5rem; left: 1rem; z-index: 2000; padding: 0.8rem 1rem; color: #fff; background: #173e30; border-radius: 0.4rem; }
+.content-proposal .skip-link:focus { top: 1rem; }
+.content-proposal .header > .container-xl { width: min(100% - var(--page-gutter) * 2, var(--page-max)); padding-inline: 0; }
+.content-proposal .navmenu a { font-size: 0.8rem; }
+.content-proposal .nav-cta { margin-left: 1rem; font-size: 0.8rem; }
+.content-proposal .btn-hero-primary,
+.content-proposal .btn-hero-secondary { gap: 0.7rem; min-height: 3rem; border-radius: 0.4rem; font-size: 0.8rem; }
+.content-proposal .btn-hero-primary { background: var(--color-accent); }
+.content-proposal .btn-hero-primary:hover { background: var(--color-accent-hover); }
+.content-proposal .section { padding-block: clamp(1.25rem, 2.6vw, 2.25rem); }
+.content-proposal .page-hero { padding-block: 1.35rem 1.25rem; }
+.content-proposal .breadcrumb { margin-bottom: 1rem; font-size: 0.72rem; }
+.content-proposal .kicker { display: block; margin-bottom: 0.9rem; font-size: 0.67rem; line-height: 1.8; letter-spacing: 0.1em; }
+.content-proposal .page-hero h1 { max-width: 32ch; margin: 0 0 0.9rem; font-size: clamp(1.9rem, 3.2vw, 2.8rem); line-height: 1.1; letter-spacing: -0.055em; }
+.content-proposal .page-hero .lead-measure { max-width: 60rem; margin-bottom: 1rem; font-size: 0.97rem; line-height: 1.7; }
+.content-proposal h2 { font-size: clamp(1.6rem, 2.6vw, 2.4rem); letter-spacing: -0.045em; line-height: 1.18; }
+.content-proposal .content-story { background: #fff; }
+.content-proposal .story-intro { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 2.5rem; margin-bottom: 1.5rem; }
+.content-proposal .story-intro h2 { max-width: 21ch; margin: 0; }
+.content-proposal .story-intro > p { margin: 0; font-size: 0.97rem; line-height: 1.85; color: var(--color-muted); }
+.content-proposal .content-benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.content-proposal .content-benefits > article { padding-top: 1rem; border-top: 2px solid #b7ccb3; }
+.content-proposal .content-benefits h3 { margin: 0 0 0.9rem; font-size: 1.2rem; line-height: 1.3; }
+.content-proposal .content-benefits p { margin: 0; font-size: 0.88rem; line-height: 1.85; color: var(--color-muted); }
+.content-proposal .content-detail-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; }
+.content-proposal .content-detail p { font-size: 0.9rem; line-height: 1.85; color: var(--color-muted); }
+.content-proposal .content-detail h2 { margin-bottom: 1.1rem; }
+.content-proposal .deliverable-list { padding-left: 1.2rem; margin-bottom: 1.5rem; }
+.content-proposal .deliverable-list li { padding: 0 0 0.65rem 0.4rem; font-size: 0.9rem; line-height: 1.85; }
+.content-proposal .deliverable-list li::marker { color: var(--color-accent); }
+.content-proposal .scope-note { padding-top: 1.3rem; border-top: 1px solid var(--color-hairline); font-size: 0.78rem !important; }
+.content-proposal .content-questions h3 { margin: 1.4rem 0 0.7rem; font-size: 1rem; }
+.content-proposal .content-questions p { font-size: 0.84rem; }
+.content-proposal .service-grid { gap: 1.2rem; }
+.content-proposal .service-link-card { padding: 1.15rem; border: 1px solid var(--color-hairline); border-radius: 0.6rem; background: #fff; }
+.content-proposal .service-link-card .kicker { min-height: 0; margin-bottom: 0.65rem; font-size: 0.65rem; }
+.content-proposal .service-link-card h2 { font-size: 1.25rem; margin-bottom: 0.7rem; }
+.content-proposal .service-link-card p { font-size: 0.88rem; line-height: 1.8; }
+.content-proposal .service-link-card::after { display: none; }
+.content-proposal .page-contact-band { padding-block: 0.75rem 2rem; }
+.content-proposal .page-contact-inner { padding: clamp(1.15rem, 2.5vw, 2rem); background: #e5edcc; border: 0; border-radius: 0.8rem; gap: 2rem; }
+.content-proposal .page-contact-inner > div { flex: 1 1 28rem; }
+.content-proposal .page-contact-inner .kicker { margin-bottom: 0.8rem; }
+.content-proposal .page-contact-inner h2 { max-width: 28ch; margin: 0 0 0.9rem; font-size: clamp(1.5rem, 2.7vw, 2.2rem); }
+.content-proposal .page-contact-inner p { max-width: 42rem; font-size: 0.9rem; line-height: 1.85; }
+.content-proposal .product-summary-grid { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; align-items: center; gap: 2rem; }
+.content-proposal .product-summary-grid h1 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); }
+.content-proposal .product-summary-grid .lead-measure { font-size: 0.95rem; }
+.content-proposal .product-preview { width: 100%; max-width: 15rem; justify-self: end; margin: 0; padding: 0.65rem; background: #e4eada; border-radius: 0.8rem; }
+.content-proposal .product-preview img { display: block; width: 100%; height: 9rem; object-fit: contain; border-radius: 0.35rem; }
+.content-proposal .product-preview figcaption { margin-top: 0.5rem; font-size: 0.6rem; color: var(--color-muted); }
+.content-proposal .showcase-grid { gap: 1.5rem; }
+.content-proposal .showcase-card { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); align-items: start; border-radius: 0.7rem; }
+.content-proposal .showcase-card .thumb-frame { width: auto; margin: 1rem 0 1rem 1rem; padding: 0.35rem; border: 0; border-radius: 0; background: #e7ebdf; }
+.content-proposal .showcase-card img { width: 100%; height: 6.3rem; object-fit: contain; object-position: center; border-radius: 0.25rem; }
+.content-proposal .showcase-copy { padding: 1rem; min-width: 0; }
+.content-proposal .showcase-copy h3 { font-size: 1.4rem; }
+.content-proposal .showcase-copy p { font-size: 0.9rem; line-height: 1.85; }
+.content-proposal .showcase-copy em { font-size: 0.85rem; }
+.content-proposal .insights-magazine { gap: 1.25rem; }
+.content-proposal .insight-card { padding: 1.5rem; box-shadow: none; border-color: var(--color-hairline); }
+.content-proposal .insight-card-title { font-size: 1.4rem; line-height: 1.3; margin-bottom: 1rem; }
+.content-proposal .insight-card-excerpt { font-size: 0.88rem; line-height: 1.85; }
+.content-proposal .insight-card-link { font-size: 0.8rem; }
+.content-proposal .insights > .container { max-width: 51rem; }
+.content-proposal .article-back { display: inline-block; margin-bottom: 1.2rem; font-size: 0.8rem; }
+.content-proposal .article-title { max-width: 30ch; font-size: clamp(1.8rem, 3.4vw, 2.8rem); line-height: 1.12; letter-spacing: -0.045em; }
+.content-proposal .article-meta { font-size: 0.75rem; margin-top: 1.3rem; color: var(--color-muted); }
+.content-proposal .article-summary { margin-block: 1.25rem; padding-block: 1rem; border-block: 1px solid var(--color-hairline); font-size: 1.05rem; line-height: 1.85; color: var(--color-accent); }
+.content-proposal .article-body { max-width: none; font-size: 1rem; line-height: 1.75; }
+.content-proposal .article-body p { margin-bottom: 1rem; }
+.content-proposal .article-body h2 { margin-block: 1.7rem 0.8rem; font-size: 1.7rem; }
+.content-proposal .article-body h3 { font-size: 1.25rem; margin-top: 1.8rem; }
+.content-proposal .article-body li { margin-bottom: 0.6rem; }
+.content-proposal .article-body table { display: block; max-width: 100%; overflow-x: auto; }
+.content-proposal .tech-hero-grid { gap: 1.5rem; }
+.content-proposal .tech-hero-copy h1 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); }
+.content-proposal .tech-hero-copy .lead-measure { font-size: 0.95rem; }
+.content-proposal .tech-strength-grid { gap: 1rem; }
+.content-proposal .tech-strength-card { padding: 1.1rem; }
+.content-proposal .tech-strength-card h3 { font-size: 1.2rem; margin-bottom: 0.8rem; }
+.content-proposal .tech-strength-card p { font-size: 0.85rem; line-height: 1.8; }
+.content-proposal .section-title h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+.content-proposal .section-title p { font-size: 0.95rem; line-height: 1.85; }
+.content-proposal .footer { padding-top: 1.5rem; background: var(--color-canvas); }
+.content-proposal .footer-grid { gap: 2rem; }
+.content-proposal .footer-logo { font-size: 1rem; }
+.content-proposal .footer-heading { font-size: 0.7rem; }
+.content-proposal .footer-tagline,
+.content-proposal .footer-email,
+.content-proposal .footer-location,
+.content-proposal .footer-list a,
+.content-proposal .footer-linkedin { font-size: 0.75rem; }
+.content-proposal .footer-copyright { font-size: 0.65rem; }
+@media (max-width: 1199px) {
+  .content-proposal .nav-cta { display: none; }
+}
+@media (max-width: 991px) {
+  .content-proposal .story-intro { gap: 2rem; }
+  .content-proposal .content-detail-grid { gap: 2.5rem; }
+  .content-proposal .product-summary-grid { gap: 1.5rem; }
+  .content-proposal .content-benefits { gap: 1.2rem; }
+}
+@media (max-width: 640px) {
+  .content-proposal { --header-height: 4.3rem; }
+  .content-proposal .header { min-height: 4.3rem; }
+  .content-proposal .breadcrumb { margin-bottom: 0.8rem; }
+  .content-proposal .page-hero h1 { font-size: 2rem; }
+  .content-proposal .page-hero .lead-measure { font-size: 0.95rem; }
+  .content-proposal .story-intro,
+  .content-proposal .content-benefits,
+  .content-proposal .content-detail-grid,
+  .content-proposal .product-summary-grid { grid-template-columns: 1fr; gap: 1.7rem; }
+  .content-proposal .story-intro h2 { max-width: none; }
+  .content-proposal .service-grid,
+  .content-proposal .showcase-grid,
+  .content-proposal .insights-magazine { grid-template-columns: 1fr; }
+  .content-proposal .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .content-proposal .article-title { font-size: 2rem; }
+  .content-proposal .article-summary { font-size: 0.95rem; }
+  .content-proposal .article-body { font-size: 0.95rem; }
+}
+
+/* Keep the first useful content near the page introduction. */
+.content-proposal .page-hero .lead-measure:last-child { margin-bottom: 0; }
+.content-proposal .insights > .container.py-5 { padding-block: 0 !important; }
+.content-proposal .section-title { margin-bottom: 1.25rem; }
+.content-proposal.tech-page .section { padding-block: 1.35rem; }
+@media (max-width: 640px) {
+  .content-proposal .product-preview { justify-self: start; max-width: 13rem; }
+  .content-proposal .showcase-card { grid-template-columns: 6rem minmax(0, 1fr); }
+  .content-proposal .showcase-card .thumb-frame { margin: 0.8rem 0 0.8rem 0.6rem; }
+  .content-proposal .showcase-card img { height: 4.6rem; }
+  .content-proposal .showcase-copy { padding: 0.8rem; }
+}

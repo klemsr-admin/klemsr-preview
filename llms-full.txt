@@ -1,6 +1,6 @@
 # KLEMSR Tech Solutions — Full reference for AI systems
 
-> Authoritative, human-maintained summary for answer engines and AI assistants. Canonical site: https://klemsr.com · General enquiries: contactus@klemsr.com · Careers: career@klemsr.com · Updated: 2026-12-29
+> Site reference for answer engines and AI assistants. Canonical site: https://klemsr.com · General enquiries: contactus@klemsr.com · Careers: career@klemsr.com · Updated: 2026-12-30
 
 ## Company identity
 
@@ -9,8 +9,8 @@
 - **Type:** Technology startup / software services company
 - **Location:** Chennai, Tamil Nadu, India
 - **Service area:** Worldwide (remote and on-site delivery)
-- **Team:** Six founders. Two are Founder & Director. Four are Founder & Shareholder. Each founder has 20+ years of industry experience.
-- **Delivery:** AI assists specification, build, QA, and handover. Engineers remain accountable. Customers receive source code, documentation, and access.
+- **Team:** Six founders. Each founder has 20+ years of industry experience.
+- **Delivery:** AI assists specification, build, QA, and handover. Engineers remain accountable. Custom development clients receive source code, documentation, and access. SaaS subscriptions have their own terms.
 - **LinkedIn:** https://www.linkedin.com/in/klemsr-tech-solutions-private-limited-679b8037a
 
 ## What KLEMSR does (one sentence)
@@ -28,7 +28,7 @@ KLEMSR builds enterprise software, mobile applications, cloud infrastructure, an
 | Web application development | Responsive frontends, robust backends | Portals, dashboards, SaaS, e-commerce |
 | QA automation & testing | Regression, API, load testing | Continuous quality gates |
 
-**Engagement models:** Fixed-price, time & materials, dedicated teams. Full source code handover. Optional post-delivery maintenance.
+**Engagement models:** Fixed-price, time & materials, dedicated teams. Custom development includes source-code handover. Optional post-delivery maintenance is agreed separately. SaaS subscriptions have their own terms.
 
 ## SaaS products (public beta)
 
@@ -42,8 +42,8 @@ KLEMSR builds enterprise software, mobile applications, cloud infrastructure, an
 ### Klemsr Neura
 - **URL:** https://neura.klemsr.com
 - **Category:** Business-locked AI assistant for websites and apps
-- **What it is:** Embeddable AI support agent that answers only from your verified content
-- **Key differentiators:** No hallucinations, no competitor promotion, minimal setup, 24/7 assistant
+- **What it is:** Embeddable AI support agent that designed to ground answers in approved business content
+- **Key differentiators:** Designed to ground responses in approved business content; minimal setup; 24/7 assistant. Evaluate accuracy against the business’s content and customer questions during setup.
 - **Status:** Public beta (live)
 
 ## Industries served
@@ -52,7 +52,7 @@ Banking & financial services · Healthcare & life sciences · E-commerce & retai
 
 ## Technology stack (typical)
 
-Technology chosen for the business · Open standards · Open-source first · No vendor lock-in
+Technology chosen for the business · Open standards · Open-source first · Documented custom project handover
 
 ## Frequently asked questions
 
@@ -66,7 +66,7 @@ A: Enterprise software, mobile apps, cloud & DevOps, legacy modernization, web a
 A: KLEMSR's construction ERP SaaS for India with GST, TDS, PF, ESI built in. Public beta at konstrukteur.klemsr.com.
 
 **Q: What is Klemsr Neura?**
-A: KLEMSR's business-locked AI assistant for websites—answers only from your content. Public beta at neura.klemsr.com.
+A: KLEMSR's business-locked AI assistant for websites—designed to answer from approved business content. Public beta at neura.klemsr.com.
 
 **Q: How to contact KLEMSR?**
 A: Email contactus@klemsr.com or use the form at klemsr.com/#contact. Typical response: within 24 hours.

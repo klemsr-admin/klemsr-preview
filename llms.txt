@@ -1,13 +1,13 @@
 # KLEMSR Tech Solutions
 
-> KLEMSR Tech Solutions Pvt Ltd. is a Chennai, India-based technology startup founded by six leaders with 20+ years of industry experience. We deliver enterprise software, mobile apps, cloud and DevOps, and production AI systems using an open-source-first approach. General enquiries: contactus@klemsr.com · Careers: career@klemsr.com · Updated: 2026-12-29
+> KLEMSR Tech Solutions Pvt Ltd. is a Chennai, India-based technology startup founded by six leaders with 20+ years of industry experience. We deliver enterprise software, mobile apps, cloud and DevOps, and production AI systems using an open-source-first approach. General enquiries: contactus@klemsr.com · Careers: career@klemsr.com · Updated: 2026-12-30
 
 ## Core pages
 
 - [Home](https://klemsr.com/): Services, selected work, products, how KLEMSR works, FAQ, and contact
 - [Services](https://klemsr.com/services/index.html): Enterprise software, mobile apps, cloud and DevOps, legacy modernization, web applications, and QA
 - [Products](https://klemsr.com/products/index.html): Konstrukteur and Klemsr Neura
-- [Technology](https://klemsr.com/technology/index.html): Architecture canvas and AI delivery circuit with engineer accountability and source handover
+- [AI & Engineering](https://klemsr.com/technology/index.html): Business AI use cases and AI-assisted engineering with engineer review, project-specific security checks, review evidence, and source handover
 - [Konstrukteur](https://klemsr.com/products/konstrukteur.html): Construction ERP for India
 - [Klemsr Neura](https://klemsr.com/products/neura.html): Business-locked AI assistant
 - [Insights](https://klemsr.com/insights/index.html): Tech and AI articles
@@ -15,7 +15,7 @@
 ## Products (SaaS, public beta)
 
 - [Konstrukteur](https://konstrukteur.klemsr.com): Construction ERP built for India—projects, procurement, compliance, and sites with GST, TDS, PF, and ESI built in
-- [Klemsr Neura](https://neura.klemsr.com): Business-locked AI assistant for websites and apps—answers only from verified content
+- [Klemsr Neura](https://neura.klemsr.com): Business-locked AI assistant for websites and apps—designed to answer from approved business content
 
 ## Services
 
@@ -29,9 +29,9 @@
 ## Key facts
 
 - Location: Chennai, Tamil Nadu, India (serves clients globally)
-- Founders: Six founders. Two are Founder & Director. Four are Founder & Shareholder. Each has 20+ years of industry experience.
-- Approach: Open-source first, no vendor lock-in, enterprise-grade quality with startup agility
-- Delivery: AI assists specification, build, QA, and handover. Engineers remain accountable. Customers receive source code, documentation, and access.
+- Founders: Six founders. Each has 20+ years of industry experience.
+- Approach: Open-source first, open standards, engineer accountability, and custom project source-code handover
+- Delivery: AI assists specification, build, QA, and handover. Engineers remain accountable. Custom development clients receive source code, documentation, and access. SaaS subscriptions have their own terms.
 - Canonical host: https://klemsr.com
 - LinkedIn: https://www.linkedin.com/in/klemsr-tech-solutions-private-limited-679b8037a
 

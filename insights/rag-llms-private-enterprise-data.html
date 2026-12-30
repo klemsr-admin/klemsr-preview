@@ -4,12 +4,12 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1" name="viewport">
-  <title>RAG and LLMs on private enterprise data: a practical guide – KLEMSR Ideas &amp; updates</title>
-  <meta name="description" content="Retrieval-augmented generation (RAG) for enterprise: grounding LLMs in your documents, improving accuracy, and keeping sensitive data under control.">
+  <title>RAG and LLMs on private enterprise data: a practical guide | KLEMSR Insights</title>
+  <meta name="description" content="Make your documents useful without losing sight of who may see them. Explore retrieval, source grounding, evaluation, and access control.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://klemsr.com/insights/rag-llms-private-enterprise-data.html">
-  <meta property="og:title" content="RAG and LLMs on private enterprise data – KLEMSR">
-  <meta property="og:description" content="Grounding LLMs in your documents: accuracy, privacy, and control with retrieval-augmented generation.">
+  <meta property="og:title" content="RAG and LLMs on private enterprise data: a practical guide | KLEMSR Insights">
+  <meta property="og:description" content="Make your documents useful without losing sight of who may see them. Explore retrieval, source grounding, evaluation, and access control.">
   <meta property="og:type" content="article">
   <script type="application/ld+json">
 {
@@ -29,9 +29,9 @@
       "@type": "BlogPosting",
       "@id": "https://klemsr.com/insights/rag-llms-private-enterprise-data.html#article",
       "headline": "RAG and LLMs on private enterprise data: a practical guide",
-      "description": "Retrieval-augmented generation (RAG) for enterprise: grounding LLMs in your documents, improving accuracy, and keeping sensitive data under control.",
+      "description": "Make your documents useful without losing sight of who may see them. Explore retrieval, source grounding, evaluation, and access control.",
       "datePublished": "2026-03-20",
-      "dateModified": "2026-03-20",
+      "dateModified": "2026-12-30",
       "inLanguage": "en-IN",
       "author": {
         "@id": "https://klemsr.com/#organization"
@@ -52,7 +52,7 @@
       "@id": "https://klemsr.com/insights/rag-llms-private-enterprise-data.html#webpage",
       "url": "https://klemsr.com/insights/rag-llms-private-enterprise-data.html",
       "name": "RAG and LLMs on private enterprise data: a practical guide",
-      "description": "Retrieval-augmented generation (RAG) for enterprise: grounding LLMs in your documents, improving accuracy, and keeping sensitive data under control.",
+      "description": "Make your documents useful without losing sight of who may see them. Explore retrieval, source grounding, evaluation, and access control.",
       "isPartOf": {
         "@id": "https://klemsr.com/#website"
       },
@@ -109,6 +109,7 @@
   <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
     <link href="../assets/css/tokens.css" rel="stylesheet">
   <link href="../assets/css/main.css" rel="stylesheet">
+  <link href="../assets/css/content-proposal.css" rel="stylesheet">
   <link rel="manifest" href="../site.webmanifest">
   <meta property="og:image" content="https://klemsr.com/assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -116,7 +117,8 @@
   <meta property="og:url" content="https://klemsr.com/insights/rag-llms-private-enterprise-data.html">
 </head>
 
-<body class="article-page insights-page">
+<body class="content-proposal article-page insights-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
     <header id="header" class="header d-flex align-items-center sticky-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
       <a href="../" class="logo logo-brand d-flex align-items-center me-auto" aria-label="KLEMSR home">
@@ -170,7 +172,7 @@
           <li><a href="../">Home</a></li>
           <li><a href="../services/index.html">Services</a></li>
           <li><a href="../products/index.html">Products</a></li>
-          <li><a href="../technology/index.html">Technology.ai</a></li>
+          <li><a href="../technology/index.html">AI &amp; Engineering</a></li>
           <li><a href="../#portfolio">Work</a></li>
           <li><a href="../insights/index.html" class="active">Insights</a></li>
           <li><a href="../#contact">Contact</a></li>
@@ -181,20 +183,20 @@
     </div>
   </header>
 
-  <main class="main">
+  <main class="main" id="main-content" tabindex="-1">
     <section class="insights section light-background">
       <div class="container py-5">
-        <a href="index.html" class="article-back"><i class="bi bi-arrow-left"></i> Back to Ideas &amp; updates</a>
+        <a href="index.html" class="article-back"><i class="bi bi-arrow-left"></i> Back to Insights</a>
 
         <header class="article-header">
           <h1 class="article-title">RAG and LLMs on private enterprise data: a practical guide</h1>
           <p class="article-meta">Ideas &amp; updates</p>
         </header>
 
-        <p class="article-summary" id="speakable-summary">Retrieval-augmented generation (RAG) for enterprise: grounding LLMs in your documents, improving accuracy, and keeping sensitive data under control.</p>
+        <p class="article-summary" id="speakable-summary">Make your documents useful without losing sight of who may see them. Explore retrieval, source grounding, evaluation, and access control.</p>
 
         <div class="article-body">
-          <p>Large language models are most useful in the enterprise when answers are grounded in <em>your</em> policies, product docs, and support history. Retrieval-augmented generation (RAG) does that by fetching relevant chunks before the model responds—reducing hallucinations and keeping responses aligned with source material.</p>
+          <p>Your policies, manuals, and support history can give an assistant useful context. Retrieval-augmented generation (RAG) retrieves relevant material before a response is produced. The retrieval process must respect the same access boundaries as the original information.</p>
           <p>Getting RAG right is as much about data engineering as it is about models: clean chunking, metadata for filtering, re-ranking, and evaluation sets that reflect real user questions. Security matters too—access controls on the index should mirror who may see which documents.</p>
           <h2>When RAG is the right pattern</h2>
           <p>RAG fits Q&amp;A over manuals, internal search that answers in sentences, and copilots that cite sources. It is a poor fit when the task is mostly numerical reasoning across fresh transactional data without a clear retrieval story—in those cases, traditional analytics or structured APIs often win.</p>
@@ -207,8 +209,8 @@
         <div class="page-contact-inner">
           <div>
             <span class="kicker">Start here</span>
-            <h2>Tell us the business problem</h2>
-            <p>Share what the business needs. We respond within 24 hours.</p>
+            <h2>Put the idea to work in your business</h2>
+            <p>Tell us the workflow you want to improve and the constraints around it. We respond within 24 hours.</p>
           </div>
           <a class="btn-hero-primary" href="../#contact">Start a conversation</a>
         </div>
@@ -234,6 +236,7 @@
             <li><a href="../services/index.html">Services</a></li>
             <li><a href="../products/konstrukteur.html">Konstrukteur</a></li>
             <li><a href="../products/neura.html">Klemsr Neura</a></li>
+            <li><a href="../technology/index.html">AI &amp; Engineering</a></li>
             <li><a href="../insights/index.html">Insights</a></li>
             <li><a href="../#faq">FAQ</a></li>
             <li><a href="../#contact">Contact</a></li>
