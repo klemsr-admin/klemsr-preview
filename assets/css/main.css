@@ -293,6 +293,8 @@ section,
 @media (max-width: 1199px) {
   .mobile-nav-toggle {
     display: inline-flex;
+    position: relative;
+    z-index: 1200;
   }
 
   .navmenu ul {
@@ -303,7 +305,12 @@ section,
     overflow: hidden;
   }
 
-  .mobile-nav-active .navmenu {
+  .mobile-nav-active .header {
+    z-index: 1200;
+  }
+
+  .mobile-nav-active::before {
+    content: "";
     position: fixed;
     inset: 0;
     z-index: 1100;
@@ -312,10 +319,11 @@ section,
 
   .mobile-nav-active .navmenu > ul {
     display: block;
-    position: absolute;
+    position: fixed;
     top: calc(var(--header-height) + 0.5rem);
     right: var(--page-gutter);
     left: var(--page-gutter);
+    z-index: 1210;
     max-height: calc(100dvh - var(--header-height) - 1.5rem);
     overflow: auto;
     padding: 0.5rem;
@@ -331,11 +339,6 @@ section,
     min-height: var(--touch-min);
     padding: 0.65rem 0.9rem;
     border-radius: var(--radius-sm);
-  }
-
-  .mobile-nav-active .mobile-nav-toggle {
-    position: relative;
-    z-index: 1200;
   }
 }
 

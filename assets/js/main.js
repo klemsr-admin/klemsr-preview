@@ -41,7 +41,8 @@
     mobileNavToggleBtn.setAttribute("tabindex", "0");
     mobileNavToggleBtn.setAttribute("aria-expanded", "false");
     mobileNavToggleBtn.setAttribute("aria-label", "Open menu");
-    mobileNavToggleBtn.addEventListener("click", function () {
+    mobileNavToggleBtn.addEventListener("click", function (event) {
+      event.stopPropagation();
       setMobileNav(!document.body.classList.contains("mobile-nav-active"));
     });
     mobileNavToggleBtn.addEventListener("keydown", function (event) {
@@ -54,6 +55,14 @@
 
   document.querySelectorAll("#navmenu a").forEach(function (link) {
     link.addEventListener("click", closeMobileNav);
+  });
+
+  document.addEventListener("click", function (event) {
+    if (!document.body.classList.contains("mobile-nav-active")) return;
+    if (mobileNavToggleBtn && mobileNavToggleBtn.contains(event.target)) return;
+    var menu = document.querySelector("#navmenu ul");
+    if (menu && menu.contains(event.target)) return;
+    closeMobileNav();
   });
 
   document.addEventListener("keydown", function (event) {
